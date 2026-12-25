@@ -1,0 +1,12 @@
+pyarrow
+crewai
+crewai_tools
+langchain_community
+langchain_huggingface
+langchain-groq
+langchain-google-genai
+load_dotenv
+fastapi
+uvicorn
+gunicorn
+langchain-google-community
